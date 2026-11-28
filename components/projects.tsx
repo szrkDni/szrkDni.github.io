@@ -10,12 +10,12 @@ import { translations } from '@/lib/translations'
 const projects = [
   {
     id: 1,
-    title: 'Web Application',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
-    technologies: ['NaN', 'Null'],
-    github: 'https://github.com',
-    demo: 'https://example.com',
+    title: 'Rock Paper Scissors Game',
+    description: 'My first university project featuring a live demo of a rock paper scissors game against the computer.',
+    image: 'public/tmpbg.png',
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    github: 'https://github.com/szrkDni/RPS-game',
+    demo: 'https://szrkdni.github.io/RPS',
   },
   {
     id: 2,
