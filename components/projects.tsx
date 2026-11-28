@@ -12,7 +12,7 @@ const projects = [
     id: 1,
     title: 'Rock Paper Scissors Game',
     description: 'My first university project featuring a live demo of a rock paper scissors game against the computer.',
-    image: 'public/tmpbg.png',
+    image: '/tmpbg.png',
     technologies: ['HTML', 'CSS', 'JavaScript'],
     github: 'https://github.com/szrkDni/RPS-game',
     demo: 'https://szrkdni.github.io/RPS',
